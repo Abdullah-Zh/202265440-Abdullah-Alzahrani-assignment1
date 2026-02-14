@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Alzahrani | Portfolio</title>
+    <meta name="description" content="Portfolio of Abdullah Alzahrani, Software Engineering student building practical web and software projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="container nav">
+            <a class="brand" href="#top" aria-label="Go to top">
+                <span class="brand-mark">AA</span>
+                <span class="brand-text">Abdullah Alzahrani</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Switch theme" type="button">
+                <span id="theme-label">Dark</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="kicker">Software Engineering Portfolio</p>
+                    <h1 class="hero-title">ABDULLAH<br>ALZAHRANI</h1>
+                    <p class="hero-subtitle">Designing clean user experiences and building reliable software systems.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projects">View Projects</a>
+                        <a class="btn btn-ghost" href="assets/Abdullah-Alzahrani-CV.pdf" download>Download CV</a>
+                        <a class="btn btn-ghost" href="#contact">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrap" aria-hidden="true">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1100&q=80" alt="Developer workspace with laptop and code" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section container">
+            <h2>About Me</h2>
+            <p>
+                I am Abdullah, a Software Engineering student focused on practical architecture, responsive interfaces,
+                and AI-assisted development workflows. I enjoy turning rough ideas into products that are clear,
+                fast, and easy to maintain.
+            </p>
+        </section>
+
+        <section id="projects" class="section container">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80" alt="Code editor on laptop screen">
+                    <div class="project-card-content">
+                        <h3>File Visualizer</h3>
+                        <p>Directory mapping tool using Composite and Strategy patterns for scalable file structure analysis.</p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80" alt="Gaming setup with keyboard and monitor">
+                    <div class="project-card-content">
+                        <h3>Gaming+ 2026</h3>
+                        <p>Conversion-focused landing page for a Saudi community gaming event with modern UI components.</p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="Charts and analytics dashboard">
+                    <div class="project-card-content">
+                        <h3>Professional CV</h3>
+                        <p>Structured resume covering education, technical skills, and selected software engineering work.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="cv" class="section container">
+            <h2>Curriculum Vitae</h2>
+            <p>
+                Download the latest version of my CV tailored to software engineering roles and internship opportunities.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="assets/Abdullah-Alzahrani-CV.pdf" download>Download My CV</a>
+            </div>
+        </section>
+
+        <section id="contact" class="section container">
+            <h2>Get In Touch</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Abdullah Alzahrani | Assignment 1 - SWE Foundation</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
