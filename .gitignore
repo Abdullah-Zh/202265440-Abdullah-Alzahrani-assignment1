@@ -1,0 +1,11 @@
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# IDES and Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
